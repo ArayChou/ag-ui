@@ -24,6 +24,10 @@ public enum EventType {
     // Tool calls
     TOOL_CALL_START,
     TOOL_CALL_ARGS,
+    /**
+     * 表示工具参数传输完成，不表示工具已执行、执行成功或已经返回结果。
+     * 执行结果由 {@link ToolCallResultEvent} 单独表达。
+     */
     TOOL_CALL_END,
     TOOL_CALL_CHUNK,
     TOOL_CALL_RESULT,
